@@ -1,0 +1,237 @@
+[
+  {
+    "id": 1,
+    "title": "Мяч Mikasa V200W",
+    "category": "balls",
+    "price": 6000,
+    "isAvailable": true,
+    "image": "images/mach-v200w.jpg",
+    "specifications": {
+      "Производитель": "Mikasa",
+      "Тип": "Мяч для зала",
+      "Размер": "5",
+      "Назначение": "Матчевые игры"
+    },
+    "description": "Официальный мяч FIVB для профессиональных игр.",
+    "badge": "Хит",
+    "rating": 4.9
+  },
+  {
+    "id": 2,
+    "title": "Мяч Mikasa V300W",
+    "category": "balls",
+    "price": 4000,
+    "isAvailable": true,
+    "image": "images/mach-v300w.jpg",
+    "specifications": {
+      "Производитель": "Mikasa",
+      "Тип": "Мяч для зала",
+      "Размер": "5",
+      "Назначение": "Тренировки и игры"
+    },
+    "description": "Мяч для тренировок и любительских игр.",
+    "rating": 4.7
+  },
+  {
+    "id": 3,
+    "title": "Мяч пляжный Mikasa BV550C Beach PRO",
+    "category": "balls",
+    "price": 4500,
+    "isAvailable": true,
+    "image": "images/mach-beach.jpg",
+    "specifications": {
+      "Производитель": "Mikasa",
+      "Тип": "Пляжный мяч",
+      "Размер": "5",
+      "Назначение": "Пляжный волейбол"
+    },
+    "description": "Мяч для пляжного волейбола.",
+    "rating": 4.8
+  },
+  {
+    "id": 4,
+    "title": "Мяч Molten V5M5000",
+    "category": "balls",
+    "price": 2000,
+    "isAvailable": true,
+    "image": "images/molten-v5m5000.webp",
+    "specifications": {
+      "Производитель": "Molten",
+      "Тип": "Мяч для зала",
+      "Размер": "5",
+      "Назначение": "Тренировки и игры"
+    },
+    "description": "Волейбольный мяч Molten для игры в зале.",
+    "badge": "Новинка",
+    "rating": 4.6
+  },
+  {
+    "id": 5,
+    "title": "Наколенники ASICS",
+    "category": "equipment",
+    "price": 1500,
+    "isAvailable": true,
+    "image": "images/nakolenniki-white.jpg",
+    "specifications": {
+      "Производитель": "ASICS",
+      "Тип": "Защита коленей",
+      "Цвет": "Белый / чёрный",
+      "Назначение": "Волейбол"
+    },
+    "description": "Защитные наколенники для тренировок и игр.",
+    "colors": {
+      "Белый": "images/nakolenniki-white.jpg",
+      "Чёрный": "images/nakolenniki-black.jpg"
+    },
+    "rating": 4.7
+  },
+  {
+    "id": 6,
+    "title": "Компрессионные рукава DEMIX",
+    "category": "equipment",
+    "price": 1500,
+    "isAvailable": true,
+    "image": "images/demix-white-new.webp",
+    "specifications": {
+      "Производитель": "DEMIX",
+      "Тип": "Компрессионные рукава",
+      "Цвет": "Белый / чёрный",
+      "Назначение": "Волейбол"
+    },
+    "description": "Компрессионные рукава для волейболистов.",
+    "colors": {
+      "Белый": "images/demix-white-new.webp",
+      "Чёрный": "images/sleeves-black.webp"
+    },
+    "rating": 4.5
+  },
+  {
+    "id": 7,
+    "title": "ASICS Sky Elite FF 3",
+    "category": "shoes",
+    "price": 17600,
+    "isAvailable": true,
+    "image": "images/asics-sky-elite-ff-3-new.webp",
+    "specifications": {
+      "Производитель": "ASICS",
+      "Тип": "Кроссовки",
+      "Размеры": "37–45",
+      "Назначение": "Игра в зале"
+    },
+    "description": "Волейбольные кроссовки для игры в зале.",
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 8,
+    "title": "Mizuno Wave Lightning Z8",
+    "category": "shoes",
+    "price": 21900,
+    "isAvailable": false,
+    "image": "images/mizuno-wave-lightning-z8.png",
+    "specifications": {
+      "Производитель": "Mizuno",
+      "Тип": "Кроссовки",
+      "Размеры": "37–45",
+      "Назначение": "Игра в зале"
+    },
+    "description": "Кроссовки для тренировок и матчей.",
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 9,
+    "title": "Nike React Hyperset 2",
+    "category": "shoes",
+    "price": 18800,
+    "isAvailable": true,
+    "image": "images/nike-hyperset.webp",
+    "specifications": {
+      "Производитель": "Nike",
+      "Тип": "Кроссовки",
+      "Размеры": "37–45",
+      "Назначение": "Игра в зале"
+    },
+    "description": "Игровые кроссовки Nike Hyperset.",
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 10,
+    "title": "Насос для мячей",
+    "category": "accessories",
+    "price": 500,
+    "isAvailable": true,
+    "image": "images/pump.webp",
+    "specifications": {
+      "Производитель": "Спортивный аксессуар",
+      "Тип": "Насос",
+      "Комплектация": "Насос, шланг, иглы, насадка",
+      "Назначение": "Накачивание мячей"
+    },
+    "description": "Компактный насос для волейбольных мячей.",
+    "rating": 4.5
+  },
+  {
+    "id": 11,
+    "title": "Сумка для мячей Mikasa",
+    "category": "accessories",
+    "price": 5500,
+    "isAvailable": true,
+    "image": "images/mikasa-bag.webp",
+    "specifications": {
+      "Производитель": "Mikasa",
+      "Тип": "Спортивная сумка",
+      "Цвет": "Синий / жёлтый",
+      "Назначение": "Переноска экипировки"
+    },
+    "description": "Сумка для хранения и переноски мячей.",
+    "rating": 4.8
+  },
+  {
+    "id": 12,
+    "title": "Перекидное табло для счёта",
+    "category": "accessories",
+    "price": 1250,
+    "isAvailable": true,
+    "image": "images/tablo.jpg",
+    "specifications": {
+      "Производитель": "Спортивный аксессуар",
+      "Тип": "Табло",
+      "Исполнение": "Перекидное",
+      "Назначение": "Ведение счёта"
+    },
+    "description": "Табло для ведения счёта матча.",
+    "rating": 4.4
+  }
+]
